@@ -1,0 +1,39 @@
+
+.product-page {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.book-details {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.book-image img {
+  width: 200px;
+  height: 300px;
+}
+
+.book-info {
+  margin-left: 20px;
+}
+
+.book-description {
+  margin-top: 20px;
+}
+
+.similar-books {
+  margin-top: 40px;
+}
+
+.book-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.book-card {
+  width: 150px;
+  text-align: center;
+}
